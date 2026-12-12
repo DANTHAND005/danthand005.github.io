@@ -1,0 +1,15 @@
+body { font: 17px/1.6 system-ui, sans-serif; margin: 0; color: #1d2a33; background: #f6f9fa; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 28px; background: #12485b; }
+header a { color: #fff; text-decoration: none; }
+.brand { font-weight: 700; font-size: 1.15em; }
+nav a { margin-left: 20px; }
+main { max-width: 860px; margin: 0 auto; padding: 24px; }
+footer { text-align: center; padding: 24px; color: #5d6b73; }
+a { color: #0b6b86; }
+pre { background: #10222b; color: #e8f1f4; padding: 14px; border-radius: 6px; overflow-x: auto; }
+code { font-size: 0.92em; }
+table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+th, td { border: 1px solid #c9d6db; padding: 6px 10px; text-align: left; }
+th { background: #e3eef1; }
+img { max-width: 100%; }
+.pages span { color: #5d6b73; font-size: 0.9em; }

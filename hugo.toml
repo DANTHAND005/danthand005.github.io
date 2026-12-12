@@ -1,0 +1,6 @@
+baseURL = 'https://danthand005.github.io/'
+title = 'Daniel Than'
+
+[params]
+  github = 'https://github.com/DANTHAND005'
+  email = 'THAND1@mymail.nku.edu'
