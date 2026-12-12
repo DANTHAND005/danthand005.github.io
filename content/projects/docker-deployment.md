@@ -5,7 +5,7 @@ description: "One command builds and starts nginx, PHP-FPM and MySQL in Docker"
 draft: false
 ---
 
-In Project 1 the API ran behind NGINX on my computer and I typed every step by hand: MySQL setup, PHP-FPM pool, NGINX site. In Project 2 one command builds and starts the whole stack in Docker.
+In Project 1 the API ran behind NGINX on my computer and I typed every step by hand: MySQL setup, PHP-FPM pool, NGINX site. In Project 2 one command, `bash setup.sh`, builds and starts the whole stack in Docker.
 
 ## The three containers
 
@@ -58,3 +58,11 @@ curl -s http://localhost:8000/api/tanks -H 'Accept: application/json'
 docker compose down        # stop, keep the database
 docker compose down -v     # stop and delete the database
 ```
+
+## Publishing this site
+
+The documentation is a Hugo site. A GitHub Actions workflow runs `hugo --minify` on every push to `main` and deploys the result to GitHub Pages.
+
+![Successful GitHub Actions run](/images/actions-run.png)
+
+![Published site](/images/published-site.png)
